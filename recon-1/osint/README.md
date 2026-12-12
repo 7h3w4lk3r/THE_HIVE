@@ -398,7 +398,7 @@ I have put together a list of the most used OSINT sources that will usually cove
 
 ### <mark style="color:orange;">Username and people search</mark>
 
-* [**User search ( search for usernames, mostly social media networks )**](https://usersearch.org)&#x20;
+* [**User search ( search for usernames, mostly social media networks )**](https://usersearch.com/)&#x20;
 * [**Thats them**](https://thatsthem.com)&#x20;
 * [**pipi ( investigation and research, you should sign up for it )**](https://pipl.com)&#x20;
 * [**Social mention ( social media search )**](http://socialmention.com)&#x20;
